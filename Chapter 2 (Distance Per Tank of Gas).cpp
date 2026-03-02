@@ -17,7 +17,13 @@ int main()
 	g = 15;
 	m = 375;
 	mpg = m / g;
-	cout << "The MPG of " << g << " and " << m << " is " << mpg;
+	cout << "The car can hold " << g << " gallons of gas." << "\n";
+	cout << "It can travle " << m << " of miles before refueling." << "\n";
+	cout << "The miles per gallon the car get is " << mpg << "." << "\n";
+
+
+	//cout << "The MPG of " << g << " and " << m << " is " << mpg;
+
 
 
 
